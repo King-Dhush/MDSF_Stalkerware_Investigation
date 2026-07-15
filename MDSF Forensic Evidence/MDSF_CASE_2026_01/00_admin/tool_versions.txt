@@ -1,0 +1,7 @@
+﻿Android Studio Version: Latest
+Gradle Version: 8.4
+Android Gradle Plugin: 8.2.2
+Kotlin Version: 1.9.22
+Room Database Version: 2.6.1
+Collection Date (UTC): 2026-07-15T11:03:44.4562229+08:00
+Collection Date (SGT): 2026-07-15 19:03:44

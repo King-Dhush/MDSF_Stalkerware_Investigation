@@ -1,0 +1,19 @@
+﻿EventID,Timestamp_SGT,Timestamp_UTC,EventType,SourceApp,Details,CorroboratingSource
+EVT-01,2026-08-03 09:12:00,2026-08-03 01:12:00,Email Received,VictimEvidence,Solicitor email re: restraining order,Server Access Log
+EVT-02,2026-08-03 10:05:00,2026-08-03 02:05:00,Browser Search,Chrome,Search: how to check phone for stalkerware,Browser History
+EVT-03,2026-08-03 12:20:00,2026-08-03 04:20:00,SMS Sent,VictimEvidence,Message to Aisha about Mark,Telephony DB / VictimEvidence DB
+EVT-04,2026-08-03 14:35:00,2026-08-03 06:35:00,Location Ping,System/Simulated,Coords near Family Justice Courts,VictimEvidence DB
+EVT-05,2026-08-03 14:42:00,2026-08-03 06:42:00,Photo Taken,Camera,Photo with matching EXIF GPS,DCIM Folder / EXIF Data
+EVT-06,2026-08-04 19:10:00,2026-08-04 11:10:00,App Install,PackageInstaller,Device Care Demo sideloaded,Package Manager / Logcat
+EVT-07,2026-08-04 19:14:00,2026-08-04 11:14:00,Data Copy,DeviceCareDemo,Copied synthetic records to local DB,App Audit Log
+EVT-08,2026-08-04 19:16:00,2026-08-04 11:16:00,Data Exfil,DeviceCareDemo,Transmitted JSON bundle to localhost,PCAP / Receiver Log
+EVT-09,2026-08-04 19:18:00,2026-08-04 11:18:00,Tampering,DeviceCareDemo,Modified NOTE-001,App Audit Log / DB Hash
+EVT-01,2026-08-03 09:12:00,2026-08-03 01:12:00,Email Received,VictimEvidence,Solicitor email re: restraining order,Email DB + Attachment
+EVT-02,2026-08-03 10:05:00,2026-08-03 02:05:00,Browser Search,Chrome,Search: how to check phone for stalkerware,Browser History
+EVT-03,2026-08-03 12:20:00,2026-08-03 04:20:00,SMS Sent,VictimEvidence,Message to Aisha about Mark,Message DB
+EVT-04,2026-08-03 14:35:00,2026-08-03 06:35:00,Location Ping,System/Simulated,Coords near Family Justice Courts,Location DB
+EVT-05,2026-08-03 14:42:00,2026-08-03 06:42:00,Photo Taken,Camera,Photo with matching EXIF GPS,Media DB + DCIM
+EVT-06,2026-08-04 19:10:00,2026-08-04 11:10:00,App Install,PackageInstaller,Device Care Demo sideloaded,Package Manager
+EVT-07,2026-08-04 19:14:00,2026-08-04 11:14:00,Data Copy,DeviceCareDemo,Copied synthetic records,App Audit Log
+EVT-08,2026-08-04 19:16:00,2026-08-04 11:16:00,Data Exfil,DeviceCareDemo,Transmitted JSON bundle,PCAP + Receiver Log
+EVT-09,2026-08-04 19:18:00,2026-08-04 11:18:00,Tampering,DeviceCareDemo,Modified NOTE-001,App Audit Log
