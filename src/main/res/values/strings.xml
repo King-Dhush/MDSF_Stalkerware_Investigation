@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeviceCare Lab</string>
+    <string name="lab_banner_title">CONTROLLED LAB — SYNTHETIC DATA ONLY</string>
+    <string name="lab_banner_detail">Classroom simulation. No personal or real device data.</string>
+
+    <string name="dashboard_eyebrow">CLASSROOM DIAGNOSTIC SIMULATOR</string>
+    <string name="dashboard_title">DeviceCare validation run</string>
+    <string name="dashboard_intro">Walk through a controlled collection workflow, package only generated records, then send the bundle to the local lab receiver.</string>
+    <string name="case_id_label">CASE MDSF-2026-SARA</string>
+    <string name="status_section_title">Run status</string>
+    <string name="status_section_hint">Updates after every action</string>
+    <string name="status_environment">Environment</string>
+    <string name="status_provider">Provider</string>
+    <string name="status_collection">Collection</string>
+    <string name="status_transfer">Transfer</string>
+    <string name="status_checking">Checking…</string>
+    <string name="status_not_started">Not started</string>
+    <string name="status_waiting_detail">Waiting for the previous step.</string>
+    <string name="status_records_count">%1$d synthetic records</string>
+    <string name="status_ready_badge">READY</string>
+    <string name="status_attention_badge">CHECK</string>
+    <string name="status_pending_badge">PENDING</string>
+    <string name="status_complete_badge">COMPLETE</string>
+
+    <string name="actions_section_title">Lab actions</string>
+    <string name="actions_section_hint">Complete the workflow in order</string>
+    <string name="action_validate">Validate target</string>
+    <string name="action_validate_hint">Confirm emulator and provider configuration</string>
+    <string name="action_collect">Collect synthetic records</string>
+    <string name="action_collect_hint">Read only the classroom evidence provider</string>
+    <string name="action_view_records">View records</string>
+    <string name="action_view_records_hint">Inspect the in-memory collection</string>
+    <string name="action_build_bundle">Build bundle</string>
+    <string name="action_build_bundle_hint">Prepare the generated lab package</string>
+    <string name="action_send">Send to localhost lab receiver</string>
+    <string name="action_send_hint">Emulator loopback only · 10.0.2.2:8765</string>
+    <string name="action_audit_log">Audit log</string>
+    <string name="action_audit_log_hint">Review every simulator action</string>
+    <string name="action_reset">Reset run</string>
+    <string name="action_reset_hint">Clear collected records and local run state</string>
+    <string name="operation_running">Working…</string>
+    <string name="operation_running_detail">The simulator is completing this lab step.</string>
+    <string name="operation_validating">Validating target…</string>
+    <string name="operation_collecting">Collecting synthetic records…</string>
+    <string name="operation_building">Building lab bundle…</string>
+    <string name="operation_sending">Sending to localhost…</string>
+    <string name="operation_resetting">Resetting run…</string>
+    <string name="operation_start_failed">Could not start action</string>
+    <string name="operation_unknown_error">The simulator did not provide an error message.</string>
+    <string name="reset_confirm_title">Reset this lab run?</string>
+    <string name="reset_confirm_message">This clears DeviceCare\'s private staged records, bundle, and audit events. Victim Evidence data is not changed.</string>
+    <string name="reset_cancel">Cancel</string>
+    <string name="reset_confirm">Reset run</string>
+
+    <string name="records_title">Synthetic records</string>
+    <string name="records_subtitle">Generated classroom evidence currently held by DeviceCare.</string>
+    <string name="records_count">%1$d RECORDS</string>
+    <string name="records_empty_title">No records collected</string>
+    <string name="records_empty_detail">Return to the dashboard and collect synthetic records first.</string>
+    <string name="record_source">SOURCE · %1$s</string>
+    <string name="record_digest">DIGEST · %1$s</string>
+    <string name="record_id">ID · %1$s</string>
+
+    <string name="audit_title">Audit log</string>
+    <string name="audit_subtitle">A local, chronological trail of simulator activity.</string>
+    <string name="audit_count">%1$d EVENTS</string>
+    <string name="audit_empty_title">No audit events yet</string>
+    <string name="audit_empty_detail">Validation, collection, bundling, transfer, and reset events appear here.</string>
+    <string name="audit_success">SUCCESS</string>
+    <string name="audit_not_success">ATTENTION</string>
+
+    <string name="navigate_back">Go back</string>
+    <string name="value_unavailable">Not available</string>
+    <string name="safety_note_title">Lab boundary</string>
+    <string name="safety_note_detail">This interface never requests device-wide access. Collection is limited to the configured synthetic classroom provider.</string>
+</resources>
